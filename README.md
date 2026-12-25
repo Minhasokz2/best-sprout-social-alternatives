@@ -119,6 +119,7 @@ Focused tools for planning, previewing and scheduling posts.
 | [OneUp](https://www.oneupapp.io) | Local businesses | Recurring posts and Google Business Profile publishing. |
 | [Meta Business Suite](https://business.facebook.com) | Facebook & Instagram only | Free native scheduling for Meta platforms. |
 | [Canva](https://www.canva.com) | Design-led teams | Design and schedule from the same editor. |
+| [Sofia](https://www.sofia-post.com/en) | Small businesses | Schedule posts from a photo library and compare engagement across networks. |
 
 ## 🤖 AI, Automation & Content Recycling
 
